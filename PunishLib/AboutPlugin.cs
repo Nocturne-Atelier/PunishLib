@@ -24,7 +24,7 @@ namespace PunishLib
                 ImGuiEx.Text($"Published and developed with ");
                 ImGui.PushFont(UiBuilder.IconFont);
                 ImGui.SameLine(0, 0);
-                ImGuiEx.Text(ImGuiColors.DalamudRed, FontAwesomeIcon.Heart.ToIconString());
+                ImGuiEx.Text(NocturneTheme.Pink, FontAwesomeIcon.Heart.ToIconString());
                 ImGui.PopFont();
                 ImGui.SameLine(0, 0);
                 ImGuiEx.Text($" by Puni.sh");
@@ -39,7 +39,7 @@ namespace PunishLib
                 ImGuiEx.Text($"Developed with ");
                 ImGui.PushFont(UiBuilder.IconFont);
                 ImGui.SameLine(0, 0);
-                ImGuiEx.Text(ImGuiColors.DalamudRed, FontAwesomeIcon.Heart.ToIconString());
+                ImGuiEx.Text(NocturneTheme.Pink, FontAwesomeIcon.Heart.ToIconString());
                 ImGui.PopFont();
                 ImGui.SameLine(0, 0);
                 ImGuiEx.Text($" by {PunishLibMain.About.Developer}, published by Puni.sh");

@@ -137,10 +137,10 @@ namespace PunishLib.ImGuiMethods
                         ImGuiEx.Text(ImGuiColors.DalamudRed, "ERROR - Invalid API Key");
 
                     if (showSuccess)
-                        ImGuiEx.Text(ImGuiColors.HealerGreen, "Success - Your key has been saved.");
+                        ImGuiEx.Text(NocturneTheme.Accent, "Success - Your key has been saved.");
 
                     if (apiTestSuccess)
-                        ImGuiEx.Text(ImGuiColors.HealerGreen, "Success - You have a valid API key.");
+                        ImGuiEx.Text(NocturneTheme.Accent, "Success - You have a valid API key.");
 
                     if (apiTestFail)
                         ImGuiEx.Text(ImGuiColors.DalamudRed, "ERROR - Your API key is invalid.");

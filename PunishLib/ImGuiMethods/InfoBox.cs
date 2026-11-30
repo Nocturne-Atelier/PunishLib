@@ -15,8 +15,8 @@ namespace PunishLib.ImGuiMethods
 {
     public class InfoBox
     {
-        public Vector4 BorderColor { get; set; } = ImGuiColors.DalamudGrey3;
-        public Vector4 LabelColor { get; set; } = ImGuiColors.DalamudWhite;
+        public Vector4 BorderColor { get; set; } = NocturneTheme.Accent;
+        public Vector4 LabelColor { get; set; } = NocturneTheme.Pink;
         public Action ContentsAction { get; set; } = () => { ImGui.Text("Action Not Set"); };
         public float CurveRadius { get; set; } = 15.0f;
         public Vector2 Size { get; set; } = Vector2.Zero;
